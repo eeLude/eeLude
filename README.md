@@ -1,16 +1,16 @@
-## Hi there 👋
+# Moro 👋
 
-<!--
-**eeLude/eeLude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olen **Eemil**, IT-tradenomi (VAMK 2026). Taustalla sähköautomaatio, nyt järjestelmät ja tietoturva.
 
-Here are some ideas to get you started:
+- Opinnäytetyö: AI-agenttien tietoturva MCP-arkkitehtuurissa (STRIDE, OWASP, prompt injection)
+- Python-automaatioita, React-sovelluksia, Azure/pilvi-projekteja
+- Vaasa, Suomi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Linkit:** [Portfolio](https://eemilluodes.fi) · [LinkedIn](https://www.linkedin.com/in/eemil-luodes/) · [Theseus (oppari)](https://www.theseus.fi/handle/10024/926117)
+
+## Projektit
+| Repo | Mitä |
+|------|------|
+| [ClipUploader](https://github.com/eeLude/ClipUploader) | Python + FFmpeg + YouTube API -pipeline |
+| [SkillManager](https://github.com/eeLude/SkillManager) | React, roolipohjainen osaamisenhallinta |
+| [React-Expenses-Tracker](https://github.com/eeLude/React-Expenses-Tracker) | React-kuluseuranta, filtterit ja kaaviot |
